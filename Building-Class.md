@@ -1,7 +1,7 @@
 PSEUDOCODE:
 
 `abstract class Building{` 
- `const timeToConstruct `</br>
+ `const timeToConstruct </br>`
     `const health`
     `defense stat`
     `Mesh buildingMesh`
