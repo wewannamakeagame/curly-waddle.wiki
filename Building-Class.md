@@ -1,18 +1,18 @@
 PSEUDOCODE:
 
-`abstract class Building{` 
- `const timeToConstruct </br>`
-    `const health`
-    `defense stat`
-    `Mesh buildingMesh`
-    `TakeDamage()`
+`abstract class Building{`<br/> 
+ `const timeToConstruct`<br/>
+    `const health`<br/>
+    `defense stat`<br/>
+    `Mesh buildingMesh`<br/>
+    `TakeDamage()`<br/>
     
-`}`
-`class farm : building{`
-    `}`
-`class OffensiveBuilding : Building{`
-    `attack stat`
-    `damagepersecond`
-    `Attack()`
-`}`
+`}`<br/>
+`class farm : building{`<br/>
+    `}`<br/>
+`class OffensiveBuilding : Building{`<br/>
+    `attack stat`<br/>
+    `damagepersecond`<br/>
+    `Attack()`<br/>
+`}`<br/>
 `ArcherTower.TakeDamage()`
